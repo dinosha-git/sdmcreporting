@@ -1,0 +1,372 @@
+{"properties": [
+  {
+    "name": "spring.datasource.encrypt",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.encrypt'"
+  },
+  {
+    "name": "spring.datasource.sslProtocol",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.sslProtocol'"
+  },
+  {
+    "name": "spring.datasource.sslProtocol",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.sslProtocol'"
+  },
+  {
+    "name": "spring.datasource.sslProtocol",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.sslProtocol'"
+  },
+  {
+    "name": "spring.datasource.sslProtocol",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.sslProtocol'"
+  },
+  {
+    "name": "spring.datasource.sslProtocol",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.sslProtocol'"
+  },
+  {
+    "name": "spring.datasource.sslProtocol",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.sslProtocol'"
+  },
+  {
+    "name": "spring.datasource.sslProtocol",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.sslProtocol'"
+  },
+  {
+    "name": "spring.jpa.hibernate.dialect",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.jpa.hibernate.dialect'"
+  },
+  {
+    "name": "spring.jpa.hibernate.dialect",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.jpa.hibernate.dialect'"
+  },
+  {
+    "name": "spring.jpa.hibernate.dialect",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.jpa.hibernate.dialect'"
+  },
+  {
+    "name": "app.api.logging.enabled",
+    "type": "java.lang.String",
+    "description": "A description for 'app.api.logging.enabled'"
+  },
+  {
+    "name": "app.api.logging.url-patterns",
+    "type": "java.lang.String",
+    "description": "A description for 'app.api.logging.url-patterns'"
+  },
+  {
+    "name": "spring.jpa.hibernate.dialect",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.jpa.hibernate.dialect'"
+  },
+  {
+    "name": "server.tomcat.max-threads",
+    "type": "java.lang.String",
+    "description": "A description for 'server.tomcat.max-threads'"
+  },
+  {
+    "name": "spring.datasource.ds2.url",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.ds2.url'"
+  },
+  {
+    "name": "spring.datasource.ds2.username",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.ds2.username'"
+  },
+  {
+    "name": "spring.datasource.ds2.password",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.ds2.password'"
+  },
+  {
+    "name": "spring.datasource.ds2.driver-class-name",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.ds2.driver-class-name'"
+  },
+  {
+    "name": "spring.datasource.ds2.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.ds2.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "spring.datasource.ds2.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.ds2.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "spring.datasource.ds2.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.ds2.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "spring.datasource.ds2.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.ds2.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "spring.datasource.ds1.url",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.ds1.url'"
+  },
+  {
+    "name": "spring.datasource.ds1.driver-class-name",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.ds1.driver-class-name'"
+  },
+  {
+    "name": "spring.datasource.ds1.password",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.ds1.password'"
+  },
+  {
+    "name": "spring.datasource.ds1.username",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.ds1.username'"
+  },
+  {
+    "name": "spring.datasource.ds1.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.ds1.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "spring.datasource.ds1.hikari.idle-timeout",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.ds1.hikari.idle-timeout'"
+  },
+  {
+    "name": "spring.datasource.ds2.hikari.idle-timeout",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasource.ds2.hikari.idle-timeout'"
+  },
+  {
+    "name": "ds1.datasource.url",
+    "type": "java.lang.String",
+    "description": "A description for 'ds1.datasource.url'"
+  },
+  {
+    "name": "ds1.datasource.username",
+    "type": "java.lang.String",
+    "description": "A description for 'ds1.datasource.username'"
+  },
+  {
+    "name": "ds1.datasource.driver-class-name",
+    "type": "java.lang.String",
+    "description": "A description for 'ds1.datasource.driver-class-name'"
+  },
+  {
+    "name": "ds1.datasource.hikari.idle-timeout",
+    "type": "java.lang.String",
+    "description": "A description for 'ds1.datasource.hikari.idle-timeout'"
+  },
+  {
+    "name": "ds1.datasource.password",
+    "type": "java.lang.String",
+    "description": "A description for 'ds1.datasource.password'"
+  },
+  {
+    "name": "ds2.datasource.url",
+    "type": "java.lang.String",
+    "description": "A description for 'ds2.datasource.url'"
+  },
+  {
+    "name": "ds2.datasource.username",
+    "type": "java.lang.String",
+    "description": "A description for 'ds2.datasource.username'"
+  },
+  {
+    "name": "ds2.datasource.password",
+    "type": "java.lang.String",
+    "description": "A description for 'ds2.datasource.password'"
+  },
+  {
+    "name": "ds2.datasource.driver-class-name",
+    "type": "java.lang.String",
+    "description": "A description for 'ds2.datasource.driver-class-name'"
+  },
+  {
+    "name": "ds2.datasource.hikari.idle-timeout",
+    "type": "java.lang.String",
+    "description": "A description for 'ds2.datasource.hikari.idle-timeout'"
+  },
+  {
+    "name": "db1.datasource.driver-class-name",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.driver-class-name'"
+  },
+  {
+    "name": "db1.datasource.url",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.url'"
+  },
+  {
+    "name": "db1.datasource.username",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.username'"
+  },
+  {
+    "name": "db1.datasource.password",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.password'"
+  },
+  {
+    "name": "db1.datasource.hikari.idle-timeout",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.hikari.idle-timeout'"
+  },
+  {
+    "name": "db2.datasource.url",
+    "type": "java.lang.String",
+    "description": "A description for 'db2.datasource.url'"
+  },
+  {
+    "name": "db2.datasource.username",
+    "type": "java.lang.String",
+    "description": "A description for 'db2.datasource.username'"
+  },
+  {
+    "name": "db2.datasource.password",
+    "type": "java.lang.String",
+    "description": "A description for 'db2.datasource.password'"
+  },
+  {
+    "name": "db2.datasource.driver-class-name",
+    "type": "java.lang.String",
+    "description": "A description for 'db2.datasource.driver-class-name'"
+  },
+  {
+    "name": "db2.datasource.hikari.idle-timeout",
+    "type": "java.lang.String",
+    "description": "A description for 'db2.datasource.hikari.idle-timeout'"
+  },
+  {
+    "name": "db1.datasource.jdbc-url",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.jdbc-url'"
+  },
+  {
+    "name": "db2.datasource..jdbc-url",
+    "type": "java.lang.String",
+    "description": "A description for 'db2.datasource..jdbc-url'"
+  },
+  {
+    "name": "db2.datasource.jdbc-url",
+    "type": "java.lang.String",
+    "description": "A description for 'db2.datasource.jdbc-url'"
+  },
+  {
+    "name": "spring.db2.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.db2.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "spring.db2.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.db2.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "spring.db2.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.db2.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "db2.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'db2.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "db1.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "db1.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "db1.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "db1.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "db1.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "db1.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "db1.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "db1.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "db1.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "db2.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'db2.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "db1.datasource.hikari.connection-timeout",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.hikari.connection-timeout'"
+  },
+  {
+    "name": "db1.datasource.hikari.max-lifetime",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.hikari.max-lifetime'"
+  },
+  {
+    "name": "db1.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "db1.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "db1.datasource.hikari.maximumPoolSize",
+    "type": "java.lang.String",
+    "description": "A description for 'db1.datasource.hikari.maximumPoolSize'"
+  },
+  {
+    "name": "db2.datasource.hikari.connection-timeout",
+    "type": "java.lang.String",
+    "description": "A description for 'db2.datasource.hikari.connection-timeout'"
+  },
+  {
+    "name": "db2.datasource.hikari.max-lifetime",
+    "type": "java.lang.String",
+    "description": "A description for 'db2.datasource.hikari.max-lifetime'"
+  }
+]}
